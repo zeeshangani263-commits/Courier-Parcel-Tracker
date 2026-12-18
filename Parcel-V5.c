@@ -296,7 +296,7 @@ void save_to_file(){
 
 void load_from_file(){
 
-    FILE *inp = fopen("courier_data", "r");
+    FILE *inp = fopen("courier_data.txt", "r");
     char line[150];
     recordcount = 0;
     if(inp == NULL){
